@@ -9,7 +9,7 @@ Classify academic performance.
 Generate statistical visualizations.
 Save and load student records using CSV files.
 
-Technologies Used
+##Technologies Used
 
 Python
 Matplotlib
@@ -19,7 +19,7 @@ Motivation
 
 I developed this project to improve my Python programming skills and explore how technology could support educational data analysis.
 
-Future Improvements
+##Future Improvements
 
 Support multiple subjects.
 Introduce a graphical user interface.

@@ -21,7 +21,15 @@ I developed this project to improve my Python programming skills and explore how
 
 ##Future Improvements
 
-Support multiple subjects.
-Introduce a graphical user interface.
-Add more advanced statistical analysis.
-Explore machine-learning applications.
+-Support multiple subjects.
+-Introduce a graphical user interface.
+-Add more advanced statistical analysis.
+-Explore machine-learning applications.
+
+## How to Run
+
+1. Download the repository.
+2. Open `Student_analysis.ipynb` in Jupyter Notebook.
+3. Run the notebook.
+4. Select option 1 to enter new students or option 2 to load saved students.
+5. View the statistics and performance graph.
